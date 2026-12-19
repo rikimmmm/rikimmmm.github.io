@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨勤 · 个人主页</title>
+<meta name="description" content="杨勤，上海交通大学外国语学院 2025 级英语专业本科生。个人主页：论文、项目、影像与联系方式。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#/home" aria-label="杨勤 · 个人主页">
+      <span class="brand-mark">杨</span>
+      <span class="brand-text">
+        <strong>杨勤</strong>
+        <em>Yang Qin</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#/home" data-i18n="nav.home">首页</a>
+      <a href="#/about" data-i18n="nav.about">关于</a>
+      <a href="#/papers" data-i18n="nav.papers">论文</a>
+      <a href="#/projects" data-i18n="nav.projects">项目</a>
+      <a href="#/gallery" data-i18n="nav.gallery">影像</a>
+      <a href="#/contact" data-i18n="nav.contact">联系</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="切换中英文 / Switch language">
+        <span class="lang-opt" data-lang-opt="zh">中</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang-opt="en">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== 视图：首页 ===== -->
+  <section class="page" id="page-home" data-page="home">
+    <div class="hero">
+      <div class="hero-text">
+        <div class="hero-avatar">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XuPibE3Iqovq1txvKk5cx0cOnYq" alt="杨勤的个人照片" onerror="this.remove()">
+          <span class="hero-avatar-fallback">杨</span>
+        </div>
+        <p class="kicker"><span class="kicker-dot"></span><span data-i18n="home.kicker">个人主页</span></p>
+        <h1 class="hero-name">杨勤<span class="hero-name-en">Yang&nbsp;Qin</span></h1>
+        <p class="hero-role" data-i18n="home.role">上海交通大学外国语学院 · 2025 级英语专业本科生</p>
+        <p class="hero-bio" data-i18n="home.bio">我是上海交通大学外国语学院 2025 级英语专业学生，对语言学习、跨文化交流、数字人文与语言智能等方向感兴趣。我希望在扎实掌握英语语言知识的基础上，探索语言与技术、人文与计算方法的交叉领域，培养跨学科研究能力。</p>
+
+        <div class="hero-tags" aria-label="研究方向">
+          <span class="tag" data-i18n="tag.1">语言学习</span>
+          <span class="tag" data-i18n="tag.2">跨文化交流</span>
+          <span class="tag" data-i18n="tag.3">数字人文</span>
+          <span class="tag" data-i18n="tag.4">语言智能</span>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#/about" data-i18n="home.cta1">了解我的经历</a>
+          <a class="btn btn-ghost" href="#/papers" data-i18n="home.cta2">论文与项目</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <p class="pc-label" data-i18n="card.label">个人档案 / Profile</p>
+        <div class="pc-mark">杨</div>
+        <dl class="pc-list">
+          <div>
+            <dt data-i18n="card.school">学校</dt>
+            <dd data-i18n="card.schoolVal">上海交通大学外国语学院</dd>
+          </div>
+          <div>
+            <dt data-i18n="card.major">专业</dt>
+            <dd data-i18n="card.majorVal">英语（本科）</dd>
+          </div>
+          <div>
+            <dt data-i18n="card.year">年级</dt>
+            <dd data-i18n="card.yearVal">2025 级</dd>
+          </div>
+          <div>
+            <dt data-i18n="card.city">所在地</dt>
+            <dd data-i18n="card.cityVal">中国 · 上海</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="home.focusTitle">研究方向与兴趣</h2>
+        <p class="section-sub" data-i18n="home.focusSub">四条彼此交汇的线索，构成我目前的学习版图。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card">
+          <span class="focus-num">01</span>
+          <h3 data-i18n="f1.t">语言学习</h3>
+          <p data-i18n="f1.d">关注第二语言习得的过程与机制，尤其是词汇、语音与写作能力如何在输入与输出中逐步形成。</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-num">02</span>
+          <h3 data-i18n="f2.t">跨文化交流</h3>
+          <p data-i18n="f2.d">关注不同文化语境下的语用差异、礼貌策略与身份表达，思考语言如何在交流中被重新塑造。</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-num">03</span>
+          <h3 data-i18n="f3.t">数字人文</h3>
+          <p data-i18n="f3.d">尝试用计算的方法处理文学与语言文本，让远读、词频与关系网络成为细读之外的另一种视角。</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-num">04</span>
+          <h3 data-i18n="f4.t">语言智能</h3>
+          <p data-i18n="f4.d">关注自然语言处理技术与语言教育的结合，思考模型能力如何转化为真实的学习支持。</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="home.exploreTitle">继续浏览</h2>
+      </div>
+      <div class="explore-grid">
+        <a class="explore-card" href="#/papers">
+          <span class="ex-index">A</span>
+          <h3 data-i18n="ex.papers.t">论文与写作</h3>
+          <p data-i18n="ex.papers.d">课程论文、读书报告与翻译实践。</p>
+          <span class="ex-arrow">→</span>
+        </a>
+        <a class="explore-card" href="#/projects">
+          <span class="ex-index">B</span>
+          <h3 data-i18n="ex.projects.t">项目</h3>
+          <p data-i18n="ex.projects.d">语料库、术语表与跨文化访谈。</p>
+          <span class="ex-arrow">→</span>
+        </a>
+        <a class="explore-card" href="#/gallery">
+          <span class="ex-index">C</span>
+          <h3 data-i18n="ex.gallery.t">影像与活动</h3>
+          <p data-i18n="ex.gallery.d">校园、城市与正在经历的事。</p>
+          <span class="ex-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：关于 ===== -->
+  <section class="page" id="page-about" data-page="about" hidden>
+    <header class="page-head">
+      <p class="kicker"><span class="kicker-dot"></span><span data-i18n="about.kicker">关于</span></p>
+      <h1 data-i18n="about.title">在语言与计算之间</h1>
+      <p class="page-lead" data-i18n="about.lead">我是一名英语专业本科生，正在学习如何把语言学的细致观察，与计算方法的规模化视野放在同一张桌子上。</p>
+    </header>
+
+    <div class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="about.eduTitle">教育经历</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-time" data-i18n="about.edu1.time">2025 — 至今</span>
+          <div class="tl-body">
+            <h3 data-i18n="about.edu1.title">上海交通大学 · 外国语学院</h3>
+            <p class="tl-meta" data-i18n="about.edu1.meta">英语专业 · 本科在读</p>
+            <p data-i18n="about.edu1.desc">系统学习英语语言与文学的基础课程，同时开始接触语料库、文本分析与数字人文的研究方法。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section reveal">
+      <div class="two-col">
+        <div>
+          <h2 data-i18n="about.courseTitle">课程方向</h2>
+          <ul class="chip-list">
+            <li data-i18n="about.c1">英语语言基础</li>
+            <li data-i18n="about.c2">英美文学</li>
+            <li data-i18n="about.c3">语言学导论</li>
+            <li data-i18n="about.c4">跨文化交际</li>
+            <li data-i18n="about.c5">笔译基础</li>
+            <li data-i18n="about.c6">学术写作</li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="about.skillTitle">语言与工具</h2>
+          <ul class="skill-list">
+            <li><span class="sk-name" data-i18n="about.s1n">汉语</span><span class="sk-desc" data-i18n="about.s1d">母语</span></li>
+            <li><span class="sk-name" data-i18n="about.s2n">英语</span><span class="sk-desc" data-i18n="about.s2d">专业在读</span></li>
+            <li><span class="sk-name" data-i18n="about.s3n">语料库与文本分析</span><span class="sk-desc" data-i18n="about.s3d">探索中</span></li>
+            <li><span class="sk-name" data-i18n="about.s4n">Python 基础</span><span class="sk-desc" data-i18n="about.s4d">学习中</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <blockquote class="pull-quote reveal">
+      <p data-i18n="about.quote">“先把语言读厚，再用方法把它读薄。”</p>
+    </blockquote>
+  </section>
+
+  <!-- ===== 视图：论文 ===== -->
+  <section class="page" id="page-papers" data-page="papers" hidden>
+    <header class="page-head">
+      <p class="kicker"><span class="kicker-dot"></span><span data-i18n="papers.kicker">论文与写作</span></p>
+      <h1 data-i18n="papers.title">写下来的思考</h1>
+      <p class="page-lead" data-i18n="papers.lead">课程论文、读书报告与翻译实践。它们大多还很稚嫩，但记录了我在学术写作上的每一次尝试。</p>
+    </header>
+
+    <p class="note" data-i18n="papers.note">以下条目为示例内容，请替换为你的真实论文信息。</p>
+
+    <div class="section">
+      <div class="paper-list">
+
+        <article class="paper reveal">
+          <div class="paper-side">
+            <span class="paper-year">2026</span>
+            <span class="paper-type" data-i18n="papers.t1type">课程论文</span>
+          </div>
+          <div class="paper-body">
+            <h3 data-i18n="papers.t1">从礼貌原则看中英商务邮件中的请求策略</h3>
+            <p class="paper-meta" data-i18n="papers.t1meta">语用学 · 课程论文 · 独立完成</p>
+            <p data-i18n="papers.t1desc">以 60 封中英文商务邮件为语料，比较直接请求与间接请求的分布差异，并讨论面子理论在跨文化商务沟通中的解释力。</p>
+            <a class="text-link" href="#/papers" data-i18n="papers.read">阅读全文 →</a>
+          </div>
+        </article>
+
+        <article class="paper reveal">
+          <div class="paper-side">
+            <span class="paper-year">2026</span>
+            <span class="paper-type" data-i18n="papers.t2type">读书报告</span>
+          </div>
+          <div class="paper-body">
+            <h3 data-i18n="papers.t2">数字人文视角下的《红楼梦》人物关系网络</h3>
+            <p class="paper-meta" data-i18n="papers.t2meta">数字人文导论 · 读书报告 · 小组作业</p>
+            <p data-i18n="papers.t2desc">尝试用共现频次构建主要人物的关系网络，比较计算结果与既有红学研究的重合与偏差。</p>
+            <a class="text-link" href="#/papers" data-i18n="papers.read">阅读全文 →</a>
+          </div>
+        </article>
+
+        <article class="paper reveal">
+          <div class="paper-side">
+            <span class="paper-year">2025</span>
+            <span class="paper-type" data-i18n="papers.t3type">翻译实践</span>
+          </div>
+          <div class="paper-body">
+            <h3 data-i18n="papers.t3">校园导览手册中译英（节选）</h3>
+            <p class="paper-meta" data-i18n="papers.t3meta">笔译基础 · 翻译实践 · 独立完成</p>
+            <p data-i18n="papers.t3desc">处理机构名称、历史沿革与方位描述三类难点，并附译后反思与术语表。</p>
+            <a class="text-link" href="#/papers" data-i18n="papers.read">阅读全文 →</a>
+          </div>
+        </article>
+
+        <article class="paper reveal">
+          <div class="paper-side">
+            <span class="paper-year">2025</span>
+            <span class="paper-type" data-i18n="papers.t4type">课程论文</span>
+          </div>
+          <div class="paper-body">
+            <h3 data-i18n="papers.t4">《了不起的盖茨比》中的叙事距离与人物塑造</h3>
+            <p class="paper-meta" data-i18n="papers.t4meta">英美文学 · 课程论文 · 独立完成</p>
+            <p data-i18n="papers.t4desc">从叙述者尼克的位置出发，分析叙事距离如何影响读者对盖茨比的理解与同情。</p>
+            <a class="text-link" href="#/papers" data-i18n="papers.read">阅读全文 →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：项目 ===== -->
+  <section class="page" id="page-projects" data-page="projects" hidden>
+    <header class="page-head">
+      <p class="kicker"><span class="kicker-dot"></span><span data-i18n="projects.kicker">项目</span></p>
+      <h1 data-i18n="projects.title">把手弄脏的练习</h1>
+      <p class="page-lead" data-i18n="projects.lead">从语料整理到术语对照，这些项目让我第一次体会到：语言研究也可以是一件需要动手搭建的事。</p>
+    </header>
+
+    <p class="note" data-i18n="projects.note">以下条目为示例内容，请替换为你的真实项目。</p>
+
+    <div class="section">
+      <div class="project-grid">
+
+        <article class="project reveal">
+          <div class="proj-top">
+            <span class="status status-doing" data-i18n="projects.s1status">进行中</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.s1">英语学习者语料库检索小工具</h3>
+          <p data-i18n="projects.s1desc">整理课程作文语料，建立标注方案，并写一个可以按词频、搭配与错误类型检索的小脚本，用来观察中国英语学习者的高频偏误。</p>
+          <ul class="proj-tags">
+            <li>Corpus</li><li>Python</li><li>Data</li>
+          </ul>
+        </article>
+
+        <article class="project reveal">
+          <div class="proj-top">
+            <span class="status status-keep" data-i18n="projects.s2status">持续更新</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.s2">语言学术语中英对照表</h3>
+          <p data-i18n="projects.s2desc">收录音系、句法、语义与语用四个方向的常用术语，附英文释义与典型例句，作为自己读文献时的随手笔记。</p>
+          <ul class="proj-tags">
+            <li>Terminology</li><li>Translation</li>
+          </ul>
+        </article>
+
+        <article class="project reveal">
+          <div class="proj-top">
+            <span class="status status-plan" data-i18n="projects.s3status">筹备中</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.s3">校园跨文化访谈计划</h3>
+          <p data-i18n="projects.s3desc">邀请校内的国际学生聊一聊他们的语言生活：用哪种语言思考、在什么场合切换、什么时候会觉得“说不清楚”。</p>
+          <ul class="proj-tags">
+            <li>Interview</li><li>Intercultural</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视图：影像 ===== -->
+  <section class="page" id="page-gallery" data-page="gallery" hidden>
+    <header class="page-head">
+      <p class="kicker"><span class="kicker-dot"></span><span data-i18n="gallery.kicker">影像与活动</span></p>
+      <h1 data-i18n="gallery.title">镜头里的日常</h1>
+      <p class="page-lead" data-i18n="gallery.lead">喜欢的不是拍照本身，而是按下快门那一刻，忽然认真看了一眼平时路过的东西。</p>
+    </header>
+
+    <p class="note" data-i18n="gallery.note">图片位置为占位块，替换为你的照片即可（把图片放进 assets 文件夹，改用 &lt;img&gt; 标签）。</p>
+
+    <div class="section">
+      <div class="photo-grid">
+        <figure class="photo reveal"><span class="ph-no">01</span><figcaption data-i18n="gallery.p1">校园 · 清晨</figcaption></figure>
+        <figure class="photo reveal"><span class="ph-no">02</span><figcaption data-i18n="gallery.p2">图书馆 · 靠窗的座位</figcaption></figure>
+        <figure class="photo reveal"><span class="ph-no">03</span><figcaption data-i18n="gallery.p3">城市 · 傍晚</figcaption></figure>
+        <figure class="photo reveal"><span class="ph-no">04</span><figcaption data-i18n="gallery.p4">街角 · 光影</figcaption></figure>
+        <figure class="photo reveal"><span class="ph-no">05</span><figcaption data-i18n="gallery.p5">书桌 · 摊开的笔记</figcaption></figure>
+        <figure class="photo reveal"><span class="ph-no">06</span><figcaption data-i18n="gallery.p6">旅途 · 站台</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="gallery.actTitle">活动经历</h2>
+        <p class="section-sub" data-i18n="gallery.actSub">示例条目，替换为你的真实经历。</p>
+      </div>
+      <ul class="act-list">
+        <li>
+          <span class="act-time">2025.09</span>
+          <div><h3 data-i18n="gallery.a1">入学 · 外国语学院</h3><p data-i18n="gallery.a1d">开始英语专业本科阶段的学习。</p></div>
+        </li>
+        <li>
+          <span class="act-time">2025.10</span>
+          <div><h3 data-i18n="gallery.a2">校园英语角</h3><p data-i18n="gallery.a2d">参与每周的口语交流活动，负责一次话题主持。</p></div>
+        </li>
+        <li>
+          <span class="act-time">2026.03</span>
+          <div><h3 data-i18n="gallery.a3">志愿服务</h3><p data-i18n="gallery.a3d">参与校内活动的接待与引导工作。</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 视图：联系 ===== -->
+  <section class="page" id="page-contact" data-page="contact" hidden>
+    <header class="page-head">
+      <p class="kicker"><span class="kicker-dot"></span><span data-i18n="contact.kicker">联系</span></p>
+      <h1 data-i18n="contact.title">欢迎写信给我</h1>
+      <p class="page-lead" data-i18n="contact.lead">如果你也在关注语言学习、数字人文或语言智能，欢迎交流想法，或者只是聊聊最近在读的书。</p>
+    </header>
+
+    <p class="note" data-i18n="contact.note">以下联系方式为占位信息，请替换为你的真实邮箱与账号。</p>
+
+    <div class="section">
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:your.name@sjtu.edu.cn">
+          <span class="cc-label" data-i18n="contact.emailLabel">邮箱 · Email</span>
+          <span class="cc-value">your.name@sjtu.edu.cn</span>
+          <span class="cc-arrow">↗</span>
+        </a>
+        <a class="contact-card" href="#/contact">
+          <span class="cc-label" data-i18n="contact.githubLabel">代码 · GitHub</span>
+          <span class="cc-value">github.com/yourname</span>
+          <span class="cc-arrow">↗</span>
+        </a>
+        <a class="contact-card" href="#/contact">
+          <span class="cc-label" data-i18n="contact.socialLabel">社交 · 豆瓣</span>
+          <span class="cc-value" data-i18n="contact.socialVal">待补充</span>
+          <span class="cc-arrow">↗</span>
+        </a>
+        <a class="contact-card" href="#/contact">
+          <span class="cc-label" data-i18n="contact.wechatLabel">微信 · WeChat</span>
+          <span class="cc-value" data-i18n="contact.wechatVal">待补充</span>
+          <span class="cc-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="contact.siteTitle">关于这个网站</h2>
+      </div>
+      <p class="body-text" data-i18n="contact.siteText">这个页面由三个文件组成：index.html 负责内容结构，style.css 负责排版与配色，script.js 负责中英文切换与页面路由。它没有后端、没有数据库，把文件夹拖进浏览器就能打开。</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-left">
+      <span class="foot-name">杨勤 · Yang Qin</span>
+      <span class="foot-sub" data-i18n="footer.sub">上海交通大学外国语学院 · 英语专业</span>
+    </div>
+    <div class="foot-right">
+      <span>© <span id="year">2026</span> Yang Qin</span>
+      <a href="#/home" class="foot-top" data-i18n="footer.top">回到顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
